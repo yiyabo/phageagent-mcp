@@ -170,9 +170,9 @@ fails a release when this table and `tools/list` differ.
 | `scripts/check_tools_doc.py` | Compares the Tools table with the live `tools/list` |
 | `PRIVACY.md` | Privacy policy |
 
-This repository is published from `integrations/phageagent-mcp` in
-[yiyabo/GAgent](https://github.com/yiyabo/GAgent); server code and access
-settings are in `app/services/phagescope_mcp/README.md` there.
+This repository is published from the PhageAgent server source, which is
+kept in a private repository; open an issue here for questions about server
+behavior or access.
 
 ## Checks
 
